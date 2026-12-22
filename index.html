@@ -11,12 +11,30 @@
 * { box-sizing: border-box; }
 body {
   margin: 0;
+  min-height: 100vh;
   font-family: Figtree, system-ui, sans-serif;
-  background: #f7fbfa;
   color: #1f3a3a;
   line-height: 1.6;
 }
-.pagina { max-width: 640px; margin: 0 auto; padding: 40px 20px 56px; }
+/* Foto de fons, quieta encara que es faci scroll */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url("fons.jpg") center / cover no-repeat;
+}
+/* Panell clar a l'esquerra, per no tapar el mural */
+.pagina {
+  max-width: 420px;
+  margin: 24px 0 24px 4vw;
+  padding: 28px 24px 32px;
+  background: #f7fbfaed;
+  border-radius: 20px;
+}
+@media (max-width: 700px) {
+  .pagina { max-width: none; margin: 16px; }
+}
 
 h1 {
   margin: 0;
