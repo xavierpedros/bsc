@@ -1,133 +1,106 @@
 <!DOCTYPE html>
 <html lang="ca">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Balears Supercomputing Center</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #f6f2ea;
-      --bg-warm: #efe8da;
-      --card: rgba(255, 253, 249, 0.88);
-      --card-hover: #ffffff;
-      --border: rgba(58, 86, 74, 0.14);
-      --border-hover: rgba(45, 106, 92, 0.35);
-      --text: #22302a;
-      --muted: #65756d;
-      --olive: #2f6b5a;
-      --sea: #3b7c8c;
-      --sun-bg: #fdf1d6;
-      --sun-border: #ebd096;
-      --sun-text: #7c5812;
-      --breeze-bg: #e3f1f0;
-      --breeze-border: #b6d8d5;
-      --breeze-text: #1f5c63;
-      --radius: 22px;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balears Supercomputing Center</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Figtree, system-ui, sans-serif;
+  background: #fbfdfc;
+  color: #1f3a3a;
+  line-height: 1.6;
+}
+.pagina { max-width: 680px; margin: 0 auto; padding: 0 20px 56px; }
 
-    * {
-      box-sizing: border-box;
-    }
+/* Capçalera petita: només el títol */
+header { padding: 28px 0 0; }
+h1 {
+  margin: 0;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #0b6674;
+  line-height: 1.3;
+}
 
-    body {
-      margin: 0;
-      min-height: 100vh;
-      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-      color: var(--text);
-      line-height: 1.65;
-      background-color: var(--bg);
-      background-image:
-        radial-gradient(circle at 12% 8%, rgba(235, 198, 132, 0.35), transparent 42%),
-        radial-gradient(circle at 90% 18%, rgba(132, 184, 176, 0.28), transparent 45%),
-        radial-gradient(circle at 50% 100%, rgba(189, 173, 141, 0.22), transparent 55%);
-    }
+section { margin-top: 36px; }
+h2 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 8px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #2f6b45;
+}
+h2 svg { flex: none; width: 56px; height: 56px; }
 
-    .container {
-      max-width: 780px;
-      margin: 0 auto;
-      padding: 60px 24px 80px;
-    }
+ul { list-style: none; margin: 0; padding: 0; }
+li { padding: 14px 0; border-bottom: 1px solid #dcebe6; }
+a { color: #0b6674; font-weight: 600; text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 3px solid #1597a8; outline-offset: 3px; }
+.access { display: block; margin-top: 2px; font-size: .85rem; color: #5d7370; }
+</style>
+</head>
 
-    header {
-      margin-bottom: 44px;
-    }
+<body>
+<div class="pagina">
 
-    .tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      font-size: 0.84rem;
-      font-weight: 600;
-      color: var(--olive);
-      background: rgba(47, 107, 90, 0.09);
-      border: 1px solid rgba(47, 107, 90, 0.18);
-      padding: 6px 13px;
-      border-radius: 999px;
-      margin-bottom: 14px;
-    }
+<header>
+  <h1>Balears Supercomputing Center</h1>
+</header>
 
-    h1 {
-      margin: 0;
-      font-family: 'Fraunces', Georgia, serif;
-      font-size: clamp(2rem, 4.4vw, 2.85rem);
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      line-height: 1.15;
-      color: var(--olive);
-    }
+<main>
 
-    .subtitle {
-      margin: 10px 0 0;
-      color: var(--muted);
-      font-size: 1.02rem;
-    }
+<section>
+  <h2>
+    <!-- imatge: claqueta -->
+    <svg viewBox="0 0 56 56" aria-hidden="true">
+      <circle cx="28" cy="28" r="28" fill="#e6f4df"/>
+      <rect x="14" y="25" width="28" height="18" rx="3" fill="#2f6b45"/>
+      <g transform="rotate(-12 14 22)">
+        <rect x="14" y="16" width="28" height="7" rx="2" fill="#2f6b45"/>
+        <path d="M19 16h5l-4 7h-5zM29 16h5l-4 7h-5z" fill="#fff"/>
+      </g>
+    </svg>
+    Pel·lícules
+  </h2>
+  <ul>
+    <li>
+      <a href="#" target="_blank">Accedir al reproductor de pel·lícules (Jellyfin)</a>
+      <span class="access">🏠 Accés només des de casa</span>
+    </li>
+    <li>
+      <a href="#" target="_blank">Accedir al descarregador de pel·lícules (Radarr)</a>
+      <span class="access">🏠 Accés només des de casa</span>
+    </li>
+  </ul>
+</section>
 
-    section {
-      margin-top: 34px;
-    }
+<section>
+  <h2>
+    <!-- imatge: notes musicals -->
+    <svg viewBox="0 0 56 56" aria-hidden="true">
+      <circle cx="28" cy="28" r="28" fill="#dcf3f4"/>
+      <path d="M23 38V18l18-4v20" fill="none" stroke="#0b6674" stroke-width="3" stroke-linejoin="round"/>
+      <ellipse cx="18.5" cy="38" rx="6" ry="4.5" fill="#0b6674"/>
+      <ellipse cx="36.5" cy="34" rx="6" ry="4.5" fill="#0b6674"/>
+    </svg>
+    Música
+  </h2>
+  <ul>
+    <li>
+      <a href="https://ubuserv.tail90e0fa.ts.net" target="_blank">Accedir al reproductor de música (Navidrome)</a>
+      <span class="access">🌐 Accés des de qualsevol lloc</span>
+    </li>
+  </ul>
+</section>
 
-    h2 {
-      margin: 0 0 14px;
-      font-family: 'Fraunces', Georgia, serif;
-      font-size: 1.35rem;
-      font-weight: 600;
-      color: var(--text);
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    h2::after {
-      content: "";
-      flex: 1;
-      height: 1px;
-      background: var(--border);
-    }
-
-    .services {
-      display: grid;
-      gap: 14px;
-    }
-
-    .service {
-      position: relative;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 18px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px 24px;
-      box-shadow: 0 8px 24px -18px rgba(34, 48, 42, 0.35);
-      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease, background 0.22s ease;
-    }
-
-    .service:hover {
-      transform: translateY(-3px);
-      background: var(--card-hover);
-      border-color: var(--border-hover);
-      box-shadow: 0
+</main>
+</div>
+</body>
