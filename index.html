@@ -35,6 +35,83 @@ h2 {
   margin: 0 0 8px;
   font-size: 1.3rem;
   font-weight: 600;
+  color: #0b6674;   /* color de Pel·lícules i Música */
+}
+h2 svg { flex: none; width: 56px; height: 56px; }
+
+ul { list-style: none; margin: 0; padding: 0; }
+li {
+  margin: 12px 0;
+  padding: 16px 20px;
+  background: #fff;
+  border: 1px solid #dcebe6;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px #1f3a3a0f;
+}
+a { color: #0b6674; font-weight: 600; text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 3px solid #1597a8; outline-offset: 3px; }
+.access { display: block; margin-top: 2px; font-size: .85rem; color: #5d7370; }
+</style>
+</head>
+
+<body>
+<div class="pagina">
+
+<header>
+  <h1>Balears Supercomputing Center</h1>
+</header>
+
+<main>
+
+<section>
+  <h2>
+    <!-- imatge: claqueta -->
+    <svg viewBox="0 0 56 56" aria-hidden="true">
+      <circle cx="28" cy="28" r="28" fill="#e6f4df"/>
+      <rect x="14" y="25" width="28" height="18" rx="3" fill="#2f6b45"/>
+      <g transform="rotate(-12 14 22)">
+        <rect x="14" y="16" width="28" height="7" rx="2" fill="#2f6b45"/>
+        <path d="M19 16h5l-4 7h-5zM29 16h5l-4 7h-5z" fill="#fff"/>
+      </g>
+    </svg>
+    Pel·lícules
+  </h2>
+  <ul>
+    <li>
+      <a href="#" target="_blank">Accedir al reproductor de pel·lícules (Jellyfin)</a>
+      <span class="access">🏠 Accés només des de casa</span>
+    </li>
+    <li>
+      <a href="#" target="_blank">Accedir al descarregador de pel·lícules (Radarr)</a>
+      <span class="access">🏠 Accés només des de casa</span>
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>
+    <!-- imatge: notes musicals -->
+    <svg viewBox="0 0 56 56" aria-hidden="true">
+      <circle cx="28" cy="28" r="28" fill="#dcf3f4"/>
+      <path d="M23 38V18l18-4v20" fill="none" stroke="#0b6674" stroke-width="3" stroke-linejoin="round"/>
+      <ellipse cx="18.5" cy="38" rx="6" ry="4.5" fill="#0b6674"/>
+      <ellipse cx="36.5" cy="34" rx="6" ry="4.5" fill="#0b6674"/>
+    </svg>
+    Música
+  </h2>
+  <ul>
+    <li>
+      <a href="https://ubuserv.tail90e0fa.ts.net" target="_blank">Accedir al reproductor de música (Navidrome)</a>
+      <span class="access">🌐 Accés des de qualsevol lloc</span>
+    </li>
+  </ul>
+</section>
+
+</main>
+</div>
+</body>
+</html>  font-weight: 600;
   color: #2f6b45;
 }
 h2 svg { flex: none; width: 56px; height: 56px; }
