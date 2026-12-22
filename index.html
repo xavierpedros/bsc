@@ -1,28 +1,88 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ca">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Website</title>
+  <title>Serveis personals</title>
   <style>
     body {
-      font-family: sans-serif;
-      max-width: 800px;
+      font-family: system-ui, sans-serif;
+      max-width: 760px;
       margin: 60px auto;
-      padding: 20px;
+      padding: 24px;
+      background: #f5f7f6;
+      color: #26332f;
       line-height: 1.7;
-      color: #333;
     }
-    h1 { color: #245c50; }
+
+    h1 {
+      color: #245c50;
+      font-size: 2rem;
+    }
+
+    h2 {
+      margin-top: 35px;
+      color: #245c50;
+      border-bottom: 1px solid #d5dfda;
+      padding-bottom: 8px;
+    }
+
+    .service {
+      background: white;
+      padding: 18px 22px;
+      margin: 14px 0;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px #0000000a;
+    }
+
+    a {
+      color: #246b59;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .access {
+      display: block;
+      margin-top: 5px;
+      font-size: 0.85rem;
+      color: #777;
+    }
   </style>
 </head>
+
 <body>
-  <h1>Welcome to my website!</h1>
-  <p>This is my first independent website.</p>
-  <h2>About</h2>
-  <p>A little introduction about this website.</p>
-  <h2>Contact</h2>
-  <p>Get in touch with me.</p>
+
+  <h1>Els meus serveis</h1>
+
+  <h2>🎞️ Pel·lícules</h2>
+
+  <div class="service">
+    <a href="#" target="_blank">
+      Accedir al reproductor de pel·lícules (Jellyfin)
+    </a>
+    <span class="access">🏠 Accés només des de casa</span>
+  </div>
+
+  <div class="service">
+    <a href="#" target="_blank">
+      Accedir al descarregador de pel·lícules (Radarr)
+    </a>
+    <span class="access">🏠 Accés només des de casa</span>
+  </div>
+
+  <h2>🔊 Música</h2>
+
+  <div class="service">
+    <a href="#" target="_blank">
+      Accedir al reproductor de música (Navidrome)
+    </a>
+    <span class="access">🌐 Accés des de qualsevol lloc</span>
+  </div>
+
 </body>
 </html>
