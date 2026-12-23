@@ -66,3 +66,108 @@ li { width: 100%; max-width: 360px; padding: 0 .4% 20px; flex: 0 0 auto; }
 }
 .imatge svg { position: absolute; width: 70%; height: 90%; right: -12%; bottom: -16%; opacity: .14; fill: #fff; }
 .imatge strong { position: relative; font-size: 2rem; color: #fff; text-shadow: 0 2px 10px #0008; }
+.targeta:hover .imatge, .targeta:focus-visible .imatge { transform: scale(1.05); }
+.titol { display: block; margin-top: 12px; }
+.access { display: block; font-size: .82rem; color: #ffffff73; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .imatge { transition: none; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Icones reutilitzables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-cine" viewBox="0 0 24 24"><path d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z"/></symbol>
+  <symbol id="i-musica" viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></symbol>
+  <symbol id="i-baixada" viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></symbol>
+</svg>
+
+<header>
+  <h1>
+    <svg aria-hidden="true" viewBox="0 0 88 48">
+      <defs>
+        <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#aa5cc3"/>
+          <stop offset="1" stop-color="#00a4dc"/>
+        </linearGradient>
+      </defs>
+      <rect width="88" height="48" rx="12" fill="url(#grad)"/>
+      <path d="M12 35V13h7.5a5.5 5.5 0 0 1 0 11H12h8a5.5 5.5 0 0 1 0 11zM50 16c-2-2-4-3-7-3-4 0-7 2-7 5.5 0 8 14 4 14 11 0 3.5-3 5.5-7 5.5-3 0-5.5-1-7.5-3M76 17a10 11 0 1 0 0 14" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    Balears Supercomputing Center
+  </h1>
+  <nav aria-label="Seccions">
+    <a href="#pelicules"><svg aria-hidden="true"><use href="#i-cine"/></svg>Pel·lícules</a>
+    <a href="#musica"><svg aria-hidden="true"><use href="#i-musica"/></svg>Música</a>
+  </nav>
+</header>
+
+<main>
+  <p class="subtitol">Emetent en directe des de Vallcarca</p>
+  <p class="subtitol" id="estat" role="status">Comprovant la connexió…</p>
+
+  <section id="pelicules">
+    <h2>Pel·lícules</h2>
+    <ul>
+      <li>
+        <a class="targeta" href="http://192.168.1.129:8096" target="_blank" rel="noopener">
+          <span class="imatge" style="--fons: linear-gradient(135deg, #5b2a6e, #0b5f86)">
+            <svg aria-hidden="true"><use href="#i-cine"/></svg>
+            <strong>Jellyfin</strong>
+          </span>
+          <span class="titol">Reproductor de pel·lícules</span>
+          <span class="access">🏠 Accés només des de casa</span>
+        </a>
+      </li>
+      <li>
+        <a class="targeta" href="http://192.168.1.129:7878" target="_blank" rel="noopener">
+          <span class="imatge" style="--fons: linear-gradient(135deg, #6b4a12, #2b2620)">
+            <svg aria-hidden="true"><use href="#i-baixada"/></svg>
+            <strong>Radarr</strong>
+          </span>
+          <span class="titol">Descarregador de pel·lícules</span>
+          <span class="access">🏠 Accés només des de casa</span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section id="musica">
+    <h2>Música</h2>
+    <ul>
+      <li>
+        <a class="targeta" href="https://ubuserv.tail90e0fa.ts.net" target="_blank" rel="noopener">
+          <span class="imatge" style="--fons: linear-gradient(135deg, #12406b, #0d6b6b)">
+            <svg aria-hidden="true"><use href="#i-musica"/></svg>
+            <strong>Navidrome</strong>
+          </span>
+          <span class="titol">Reproductor de música</span>
+          <span class="access">🌐 Accés des de qualsevol lloc</span>
+        </a>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<script>
+// Si el servidor local respon, ets a casa
+const estat = document.getElementById('estat');
+fetch('http://192.168.1.129:8096/System/Info/Public', {
+  mode: 'no-cors',
+  cache: 'no-store',
+  signal: AbortSignal.timeout(3000)
+}).then(() => {
+  estat.textContent = '🏠 Estàs connectat a casa';
+}).catch(() => {
+  estat.textContent = '🌐 Estàs connectat a fora de casa';
+  document.querySelectorAll('#pelicules .targeta')
+    .forEach(t => t.style.opacity = '.35');
+});
+</script>
+
+</body>
+</html>
