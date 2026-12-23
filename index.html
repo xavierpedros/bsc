@@ -162,8 +162,9 @@ fetch('http://192.168.1.129:90', {
   signal: AbortSignal.timeout(3000)
 }).then(() => {
   estat.textContent = '🏠 Estàs connectat a casa';
-}).catch(() => {
-  estat.textContent = '🌐 Estàs connectat a fora de casa';
+}).catch((error) => {
+  estat.textContent = '🌐 Estàs connectat a fora de casa (' +
+    location.protocol + ' ' + error.name + ')';
   document.querySelectorAll('#pelicules .targeta')
     .forEach(t => t.style.opacity = '.35');
 });
