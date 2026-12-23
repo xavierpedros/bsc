@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101010">
 <title>Balears Supercomputing Center</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 48'><rect width='88' height='48' rx='12' fill='%23705fc8'/><path d='M12 35V13h7.5a5.5 5.5 0 0 1 0 11H12h8a5.5 5.5 0 0 1 0 11zM50 16c-2-2-4-3-7-3-4 0-7 2-7 5.5 0 8 14 4 14 11 0 3.5-3 5.5-7 5.5-3 0-5.5-1-7.5-3M76 17a10 11 0 1 0 0 14' fill='none' stroke='white' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 48'><rect width='88' height='48' fill='%23705fc8'/><path d='M12 35V13h7.5a5.5 5.5 0 0 1 0 11H12h8a5.5 5.5 0 0 1 0 11zM50 16c-2-2-4-3-7-3-4 0-7 2-7 5.5 0 8 14 4 14 11 0 3.5-3 5.5-7 5.5-3 0-5.5-1-7.5-3M76 17a10 11 0 1 0 0 14' fill='none' stroke='white' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;700&display=swap" rel="stylesheet">
@@ -68,7 +68,8 @@ li { width: 100%; max-width: 360px; padding: 0 .4% 20px; flex: 0 0 auto; }
 .imatge strong { position: relative; font-size: 2rem; color: #fff; text-shadow: 0 2px 10px #0008; }
 .targeta:hover .imatge, .targeta:focus-visible .imatge { transform: scale(1.05); }
 .titol { display: block; margin-top: 12px; }
-.access { display: block; font-size: .82rem; color: #ffffff73; }
+.access { display: flex; align-items: center; justify-content: center; gap: 5px; font-size: .82rem; color: #ffffff73; }
+.access svg { width: 15px; height: 15px; fill: #00a4dc; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -84,6 +85,8 @@ li { width: 100%; max-width: 360px; padding: 0 .4% 20px; flex: 0 0 auto; }
   <symbol id="i-cine" viewBox="0 0 24 24"><path d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z"/></symbol>
   <symbol id="i-musica" viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></symbol>
   <symbol id="i-baixada" viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></symbol>
+  <symbol id="i-casa" viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></symbol>
+  <symbol id="i-mon" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1 17.93A8 8 0 0 1 4.21 9.79L9 15v1a2 2 0 0 0 2 2zm6.9-2.54A2 2 0 0 0 16 16h-1v-3a1 1 0 0 0-1-1H8v-2h2a1 1 0 0 0 1-1V7h2a2 2 0 0 0 2-2v-.41a8 8 0 0 1 2.9 12.8z"/></symbol>
 </svg>
 
 <header>
@@ -95,7 +98,7 @@ li { width: 100%; max-width: 360px; padding: 0 .4% 20px; flex: 0 0 auto; }
           <stop offset="1" stop-color="#00a4dc"/>
         </linearGradient>
       </defs>
-      <rect width="88" height="48" rx="12" fill="url(#grad)"/>
+      <rect width="88" height="48" fill="url(#grad)"/>
       <path d="M12 35V13h7.5a5.5 5.5 0 0 1 0 11H12h8a5.5 5.5 0 0 1 0 11zM50 16c-2-2-4-3-7-3-4 0-7 2-7 5.5 0 8 14 4 14 11 0 3.5-3 5.5-7 5.5-3 0-5.5-1-7.5-3M76 17a10 11 0 1 0 0 14" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>
     Balears Supercomputing Center
@@ -119,7 +122,7 @@ li { width: 100%; max-width: 360px; padding: 0 .4% 20px; flex: 0 0 auto; }
             <strong>Jellyfin</strong>
           </span>
           <span class="titol">Reproductor de pel·lícules</span>
-          <span class="access">🏠 Accés només des de casa</span>
+          <span class="access"><svg aria-hidden="true"><use href="#i-casa"/></svg>Accés només des de casa</span>
         </a>
       </li>
       <li>
@@ -129,7 +132,7 @@ li { width: 100%; max-width: 360px; padding: 0 .4% 20px; flex: 0 0 auto; }
             <strong>Radarr</strong>
           </span>
           <span class="titol">Descarregador de pel·lícules</span>
-          <span class="access">🏠 Accés només des de casa</span>
+          <span class="access"><svg aria-hidden="true"><use href="#i-casa"/></svg>Accés només des de casa</span>
         </a>
       </li>
     </ul>
@@ -145,7 +148,7 @@ li { width: 100%; max-width: 360px; padding: 0 .4% 20px; flex: 0 0 auto; }
             <strong>Navidrome</strong>
           </span>
           <span class="titol">Reproductor de música</span>
-          <span class="access">🌐 Accés des de qualsevol lloc</span>
+          <span class="access"><svg aria-hidden="true"><use href="#i-mon"/></svg>Accés des de qualsevol lloc</span>
         </a>
       </li>
     </ul>
