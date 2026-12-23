@@ -108,13 +108,12 @@ li { width: 100%; max-width: 360px; padding: 0 .4% 20px; flex: 0 0 auto; }
 
 <main>
   <p class="subtitol">Emetent en directe des de Vallcarca</p>
-  <p class="subtitol" id="estat" role="status">Comprovant la connexió…</p>
 
   <section id="pelicules">
     <h2>Pel·lícules</h2>
     <ul>
       <li>
-        <a class="targeta" href="http://192.168.1.129:8096" target="_blank" rel="noopener">
+        <a class="targeta" href="#" target="_blank" rel="noopener">
           <span class="imatge" style="--fons: linear-gradient(135deg, #5b2a6e, #0b5f86)">
             <svg aria-hidden="true"><use href="#i-cine"/></svg>
             <strong>Jellyfin</strong>
@@ -124,7 +123,7 @@ li { width: 100%; max-width: 360px; padding: 0 .4% 20px; flex: 0 0 auto; }
         </a>
       </li>
       <li>
-        <a class="targeta" href="http://192.168.1.129:7878" target="_blank" rel="noopener">
+        <a class="targeta" href="#" target="_blank" rel="noopener">
           <span class="imatge" style="--fons: linear-gradient(135deg, #6b4a12, #2b2620)">
             <svg aria-hidden="true"><use href="#i-baixada"/></svg>
             <strong>Radarr</strong>
@@ -152,23 +151,6 @@ li { width: 100%; max-width: 360px; padding: 0 .4% 20px; flex: 0 0 auto; }
     </ul>
   </section>
 </main>
-
-<script>
-// Si el servidor local respon, ets a casa
-const estat = document.getElementById('estat');
-fetch('http://192.168.1.129:90', {
-  mode: 'no-cors',
-  cache: 'no-store',
-  signal: AbortSignal.timeout(3000)
-}).then(() => {
-  estat.textContent = '🏠 Estàs connectat a casa';
-}).catch((error) => {
-  estat.textContent = '🌐 Estàs connectat a fora de casa (' +
-    location.protocol + ' ' + error.name + ')';
-  document.querySelectorAll('#pelicules .targeta')
-    .forEach(t => t.style.opacity = '.35');
-});
-</script>
 
 </body>
 </html>
