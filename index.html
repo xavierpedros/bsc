@@ -156,7 +156,7 @@ li { width: 100%; max-width: 360px; padding: 0 .4% 20px; flex: 0 0 auto; }
 <script>
 // Si el servidor local respon, ets a casa
 const estat = document.getElementById('estat');
-fetch('http://192.168.1.129:8096/System/Info/Public', {
+fetch('http://192.168.1.129:90', {
   mode: 'no-cors',
   cache: 'no-store',
   signal: AbortSignal.timeout(3000)
