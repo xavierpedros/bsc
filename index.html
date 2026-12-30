@@ -3,95 +3,55 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101010">
+<meta name="theme-color" content="#0f1c24">
 <title>Balears Supercomputing Center</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 48'><rect width='88' height='48' fill='%23705fc8'/><path d='M12 35V13h7.5a5.5 5.5 0 0 1 0 11H12h8a5.5 5.5 0 0 1 0 11zM50 16c-2-2-4-3-7-3-4 0-7 2-7 5.5 0 8 14 4 14 11 0 3.5-3 5.5-7 5.5-3 0-5.5-1-7.5-3M76 17a10 11 0 1 0 0 14' fill='none' stroke='white' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400&family=Noto+Sans:wght@700&display=swap" rel="stylesheet">
 <style>
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  min-height: 100vh;
-  background: #101010;
-  color: #ffffffb3;
-  font-family: "Noto Sans", system-ui, sans-serif;
-  line-height: 1.4;
-}
-a { color: inherit; text-decoration: none; }
-a:focus-visible { outline: 3px solid #00a4dc; outline-offset: 3px; border-radius: 4px; }
-
-/* Barra superior */
-header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px 28px;
-  padding: 12px 3.3%;
-  color: #fff;
-}
-h1 { display: flex; align-items: center; gap: 12px; margin: 0; font-size: 1.15rem; font-weight: 700; }
-h1 svg { flex: none; width: 62px; height: 34px; }
-nav { display: flex; gap: 8px; }
-nav a { display: flex; align-items: center; gap: 8px; padding: 6px 10px; border-radius: 4px; font-size: .95rem; }
-nav a:hover { background: #ffffff1a; }
-nav svg { width: 22px; height: 22px; fill: currentColor; }
-
-/* Seccions */
-main { padding: 0 2.9% 48px; }
-.subtitol { margin: 4px .4% 0; font-size: .9rem; color: #ffffff80; }
-section { margin-top: 32px; scroll-margin-top: 16px; }
-h2 { margin: 0 .4% 14px; font-size: 1.6rem; font-weight: 400; }
-
-ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; }
-li { width: 100%; max-width: 360px; padding: 0 .4% 20px; flex: 0 0 auto; }
-@media (min-width: 560px) { li { width: 50%; } }
-@media (min-width: 900px) { li { width: 33.333%; max-width: 330px; } }
-
-/* Targetes com les biblioteques de Jellyfin */
-.targeta { display: block; text-align: center; }
-.imatge {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-  border-radius: 4px;
-  background: var(--fons);
-  box-shadow: 0 2px 8px #0006;
-  transition: transform .2s ease;
-}
-.imatge svg { position: absolute; width: 70%; height: 90%; right: -12%; bottom: -16%; opacity: .14; fill: #fff; }
-.imatge strong { position: relative; font-size: 2rem; color: #fff; text-shadow: 0 2px 10px #0008; }
-.targeta:hover .imatge, .targeta:focus-visible .imatge { transform: scale(1.05); }
-.titol { display: block; margin-top: 12px; }
-.access { display: flex; align-items: center; justify-content: center; gap: 5px; font-size: .82rem; color: #ffffff73; }
-.access svg { width: 15px; height: 15px; fill: #00a4dc; }
-
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .imatge { transition: none; }
-}
+:root{--mar:#0f1c24;--linia:#2b4350;--text:#e8e4da;--suau:#8da0a8;--accent:#7fd3f2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--mar);color:var(--text);font-family:"Inter",system-ui,sans-serif;display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:100vh}
+figure{margin:0;align-self:center}
+svg{display:block;width:100%;max-height:100vh;fill:none;stroke-linejoin:round}
+.terra{fill:url(#illes);transition:fill .2s}
+.noms{fill:var(--suau);font:italic 15px "Cormorant Garamond",Georgia,serif;letter-spacing:.2em}
+.graella{stroke:#ffffff14}.graella text{stroke:none;fill:var(--suau);font-size:10px}
+aside{padding:40px 32px}
+h1,h2,strong{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500}
+h1{font-size:2.1rem;line-height:1.1;margin:0 0 12px}
+p{color:var(--suau);font-size:.85rem;line-height:1.6;margin:0 0 32px}
+section{border-top:1px solid var(--linia);padding:16px 0}
+h2{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 6px;font-size:.8rem;font-family:inherit;letter-spacing:.18em;text-transform:uppercase;color:var(--suau)}
+h2 em{font:italic .95rem "Cormorant Garamond",Georgia,serif;letter-spacing:0;text-transform:none}
+section a{display:block;padding:8px 0;color:inherit;text-decoration:none}
+strong{display:block;font-size:1.6rem}
+span{font-size:.8rem;color:var(--suau)}
+section a:hover strong,section a:focus-visible strong{color:var(--accent)}
+a:focus-visible{outline:1px solid var(--accent);outline-offset:4px}
+@media(max-width:800px){body{display:block}aside{border:0;padding:24px}}
+body:has(#eines:hover) .t-eines,body:has(#eines:focus-within) .t-eines,body:has(#eines:target) .t-eines{fill:var(--accent);stroke:#fff;stroke-width:10;paint-order:stroke}body:has(#pelicules:hover) .t-pelicules,body:has(#pelicules:focus-within) .t-pelicules,body:has(#pelicules:target) .t-pelicules{fill:var(--accent);stroke:#fff;stroke-width:10;paint-order:stroke}body:has(#musica:hover) .t-musica,body:has(#musica:focus-within) .t-musica,body:has(#musica:target) .t-musica{fill:var(--accent);stroke:#fff;stroke-width:10;paint-order:stroke}svg.logo{width:110px;height:60px;margin:0 0 20px;stroke-linejoin:round}
+h1{display:flex;align-items:center;gap:12px;font-family:"Noto Sans",system-ui,sans-serif;font-weight:700;font-size:1.15rem;line-height:1.4;color:#fff}
+svg.logo{flex:none;width:62px;height:34px;margin:0}
+strong{font-family:"Noto Sans",system-ui,sans-serif;font-weight:700;font-size:1.15rem;color:#fff}
+section a{display:flex;align-items:center;gap:14px}
+.ico{flex:none;display:grid;place-items:center;width:64px;height:40px;border-radius:4px}
+.ico svg{width:22px;height:22px;fill:#fff}
 </style>
 </head>
-
 <body>
-
-<!-- Icones reutilitzables -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-cine" viewBox="0 0 24 24"><path d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z"/></symbol>
-  <symbol id="i-musica" viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></symbol>
-  <symbol id="i-baixada" viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></symbol>
-  <symbol id="i-casa" viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></symbol>
-  <symbol id="i-mon" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1 17.93A8 8 0 0 1 4.21 9.79L9 15v1a2 2 0 0 0 2 2zm6.9-2.54A2 2 0 0 0 16 16h-1v-3a1 1 0 0 0-1-1H8v-2h2a1 1 0 0 0 1-1V7h2a2 2 0 0 0 2-2v-.41a8 8 0 0 1 2.9 12.8z"/></symbol>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0"><symbol id="i-cine" viewBox="0 0 24 24"><path d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z"/></symbol><symbol id="i-musica" viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></symbol><symbol id="i-baixada" viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></symbol><symbol id="i-cerca" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></symbol></svg>
+<figure>
+<svg viewBox="0 0 830 560" role="img" aria-label="Mapa de les illes Balears">
+<defs><linearGradient id="illes" gradientUnits="userSpaceOnUse" x1="40" y1="480" x2="790" y2="80"><stop offset="0" stop-color="#aa5cc3"/><stop offset="1" stop-color="#00a4dc"/></linearGradient></defs>
+<g class="graella"><path d="M240 0V560"/><text x="244" y="14">2° E</text><path d="M472 0V560"/><text x="476" y="14">3° E</text><path d="M703 0V560"/><text x="707" y="14">4° E</text><path d="M0 380H830"/><text x="6" y="376">39° N</text><path d="M0 80H830"/><text x="6" y="76">40° N</text></g>
+<path d="M59.4 389.0 L71.0 374.0 L89.5 356.0 L112.6 347.0 L131.2 344.0 L152.0 365.0 L145.1 380.0 L135.8 392.0 L112.6 407.0 L103.4 419.0 L94.1 428.0 L80.2 413.0 L59.4 410.0 L64.0 401.0ZM321.1 206.0 L348.9 182.0 L376.7 161.0 L402.1 140.0 L429.9 122.0 L460.0 107.0 L490.1 98.0 L520.3 92.0 L499.4 107.0 L490.1 110.0 L504.0 125.0 L517.9 128.0 L501.7 143.0 L508.7 155.0 L548.0 152.0 L557.3 140.0 L575.8 152.0 L582.8 164.0 L575.8 182.0 L578.2 200.0 L561.9 215.0 L534.2 254.0 L522.6 272.0 L497.1 287.0 L483.2 299.0 L467.0 272.0 L448.5 272.0 L423.0 269.0 L409.1 227.0 L388.2 209.0 L367.4 218.0 L362.8 239.0 L348.9 233.0 L344.2 221.0 L325.7 218.0ZM654.6 83.0 L663.8 65.0 L687.0 62.0 L717.1 65.0 L724.1 53.0 L735.6 68.0 L749.5 68.0 L765.8 83.0 L775.0 119.0 L770.4 134.0 L749.5 119.0 L721.7 110.0 L696.3 101.0 L668.5 101.0 L663.8 95.0ZM98.7 461.0 L108.0 455.0 L115.0 464.0 L126.5 473.0 L140.4 479.0 L142.7 485.0 L128.9 485.0 L121.9 473.0 L108.0 470.0 L105.7 482.0 L98.7 476.0Z" stroke="var(--linia)" stroke-width="65.4"/><path d="M59.4 389.0 L71.0 374.0 L89.5 356.0 L112.6 347.0 L131.2 344.0 L152.0 365.0 L145.1 380.0 L135.8 392.0 L112.6 407.0 L103.4 419.0 L94.1 428.0 L80.2 413.0 L59.4 410.0 L64.0 401.0ZM321.1 206.0 L348.9 182.0 L376.7 161.0 L402.1 140.0 L429.9 122.0 L460.0 107.0 L490.1 98.0 L520.3 92.0 L499.4 107.0 L490.1 110.0 L504.0 125.0 L517.9 128.0 L501.7 143.0 L508.7 155.0 L548.0 152.0 L557.3 140.0 L575.8 152.0 L582.8 164.0 L575.8 182.0 L578.2 200.0 L561.9 215.0 L534.2 254.0 L522.6 272.0 L497.1 287.0 L483.2 299.0 L467.0 272.0 L448.5 272.0 L423.0 269.0 L409.1 227.0 L388.2 209.0 L367.4 218.0 L362.8 239.0 L348.9 233.0 L344.2 221.0 L325.7 218.0ZM654.6 83.0 L663.8 65.0 L687.0 62.0 L717.1 65.0 L724.1 53.0 L735.6 68.0 L749.5 68.0 L765.8 83.0 L775.0 119.0 L770.4 134.0 L749.5 119.0 L721.7 110.0 L696.3 101.0 L668.5 101.0 L663.8 95.0ZM98.7 461.0 L108.0 455.0 L115.0 464.0 L126.5 473.0 L140.4 479.0 L142.7 485.0 L128.9 485.0 L121.9 473.0 L108.0 470.0 L105.7 482.0 L98.7 476.0Z" stroke="var(--mar)" stroke-width="64"/><path d="M59.4 389.0 L71.0 374.0 L89.5 356.0 L112.6 347.0 L131.2 344.0 L152.0 365.0 L145.1 380.0 L135.8 392.0 L112.6 407.0 L103.4 419.0 L94.1 428.0 L80.2 413.0 L59.4 410.0 L64.0 401.0ZM321.1 206.0 L348.9 182.0 L376.7 161.0 L402.1 140.0 L429.9 122.0 L460.0 107.0 L490.1 98.0 L520.3 92.0 L499.4 107.0 L490.1 110.0 L504.0 125.0 L517.9 128.0 L501.7 143.0 L508.7 155.0 L548.0 152.0 L557.3 140.0 L575.8 152.0 L582.8 164.0 L575.8 182.0 L578.2 200.0 L561.9 215.0 L534.2 254.0 L522.6 272.0 L497.1 287.0 L483.2 299.0 L467.0 272.0 L448.5 272.0 L423.0 269.0 L409.1 227.0 L388.2 209.0 L367.4 218.0 L362.8 239.0 L348.9 233.0 L344.2 221.0 L325.7 218.0ZM654.6 83.0 L663.8 65.0 L687.0 62.0 L717.1 65.0 L724.1 53.0 L735.6 68.0 L749.5 68.0 L765.8 83.0 L775.0 119.0 L770.4 134.0 L749.5 119.0 L721.7 110.0 L696.3 101.0 L668.5 101.0 L663.8 95.0ZM98.7 461.0 L108.0 455.0 L115.0 464.0 L126.5 473.0 L140.4 479.0 L142.7 485.0 L128.9 485.0 L121.9 473.0 L108.0 470.0 L105.7 482.0 L98.7 476.0Z" stroke="var(--linia)" stroke-width="47.4"/><path d="M59.4 389.0 L71.0 374.0 L89.5 356.0 L112.6 347.0 L131.2 344.0 L152.0 365.0 L145.1 380.0 L135.8 392.0 L112.6 407.0 L103.4 419.0 L94.1 428.0 L80.2 413.0 L59.4 410.0 L64.0 401.0ZM321.1 206.0 L348.9 182.0 L376.7 161.0 L402.1 140.0 L429.9 122.0 L460.0 107.0 L490.1 98.0 L520.3 92.0 L499.4 107.0 L490.1 110.0 L504.0 125.0 L517.9 128.0 L501.7 143.0 L508.7 155.0 L548.0 152.0 L557.3 140.0 L575.8 152.0 L582.8 164.0 L575.8 182.0 L578.2 200.0 L561.9 215.0 L534.2 254.0 L522.6 272.0 L497.1 287.0 L483.2 299.0 L467.0 272.0 L448.5 272.0 L423.0 269.0 L409.1 227.0 L388.2 209.0 L367.4 218.0 L362.8 239.0 L348.9 233.0 L344.2 221.0 L325.7 218.0ZM654.6 83.0 L663.8 65.0 L687.0 62.0 L717.1 65.0 L724.1 53.0 L735.6 68.0 L749.5 68.0 L765.8 83.0 L775.0 119.0 L770.4 134.0 L749.5 119.0 L721.7 110.0 L696.3 101.0 L668.5 101.0 L663.8 95.0ZM98.7 461.0 L108.0 455.0 L115.0 464.0 L126.5 473.0 L140.4 479.0 L142.7 485.0 L128.9 485.0 L121.9 473.0 L108.0 470.0 L105.7 482.0 L98.7 476.0Z" stroke="var(--mar)" stroke-width="46"/><path d="M59.4 389.0 L71.0 374.0 L89.5 356.0 L112.6 347.0 L131.2 344.0 L152.0 365.0 L145.1 380.0 L135.8 392.0 L112.6 407.0 L103.4 419.0 L94.1 428.0 L80.2 413.0 L59.4 410.0 L64.0 401.0ZM321.1 206.0 L348.9 182.0 L376.7 161.0 L402.1 140.0 L429.9 122.0 L460.0 107.0 L490.1 98.0 L520.3 92.0 L499.4 107.0 L490.1 110.0 L504.0 125.0 L517.9 128.0 L501.7 143.0 L508.7 155.0 L548.0 152.0 L557.3 140.0 L575.8 152.0 L582.8 164.0 L575.8 182.0 L578.2 200.0 L561.9 215.0 L534.2 254.0 L522.6 272.0 L497.1 287.0 L483.2 299.0 L467.0 272.0 L448.5 272.0 L423.0 269.0 L409.1 227.0 L388.2 209.0 L367.4 218.0 L362.8 239.0 L348.9 233.0 L344.2 221.0 L325.7 218.0ZM654.6 83.0 L663.8 65.0 L687.0 62.0 L717.1 65.0 L724.1 53.0 L735.6 68.0 L749.5 68.0 L765.8 83.0 L775.0 119.0 L770.4 134.0 L749.5 119.0 L721.7 110.0 L696.3 101.0 L668.5 101.0 L663.8 95.0ZM98.7 461.0 L108.0 455.0 L115.0 464.0 L126.5 473.0 L140.4 479.0 L142.7 485.0 L128.9 485.0 L121.9 473.0 L108.0 470.0 L105.7 482.0 L98.7 476.0Z" stroke="var(--linia)" stroke-width="31.4"/><path d="M59.4 389.0 L71.0 374.0 L89.5 356.0 L112.6 347.0 L131.2 344.0 L152.0 365.0 L145.1 380.0 L135.8 392.0 L112.6 407.0 L103.4 419.0 L94.1 428.0 L80.2 413.0 L59.4 410.0 L64.0 401.0ZM321.1 206.0 L348.9 182.0 L376.7 161.0 L402.1 140.0 L429.9 122.0 L460.0 107.0 L490.1 98.0 L520.3 92.0 L499.4 107.0 L490.1 110.0 L504.0 125.0 L517.9 128.0 L501.7 143.0 L508.7 155.0 L548.0 152.0 L557.3 140.0 L575.8 152.0 L582.8 164.0 L575.8 182.0 L578.2 200.0 L561.9 215.0 L534.2 254.0 L522.6 272.0 L497.1 287.0 L483.2 299.0 L467.0 272.0 L448.5 272.0 L423.0 269.0 L409.1 227.0 L388.2 209.0 L367.4 218.0 L362.8 239.0 L348.9 233.0 L344.2 221.0 L325.7 218.0ZM654.6 83.0 L663.8 65.0 L687.0 62.0 L717.1 65.0 L724.1 53.0 L735.6 68.0 L749.5 68.0 L765.8 83.0 L775.0 119.0 L770.4 134.0 L749.5 119.0 L721.7 110.0 L696.3 101.0 L668.5 101.0 L663.8 95.0ZM98.7 461.0 L108.0 455.0 L115.0 464.0 L126.5 473.0 L140.4 479.0 L142.7 485.0 L128.9 485.0 L121.9 473.0 L108.0 470.0 L105.7 482.0 L98.7 476.0Z" stroke="var(--mar)" stroke-width="30"/><path d="M59.4 389.0 L71.0 374.0 L89.5 356.0 L112.6 347.0 L131.2 344.0 L152.0 365.0 L145.1 380.0 L135.8 392.0 L112.6 407.0 L103.4 419.0 L94.1 428.0 L80.2 413.0 L59.4 410.0 L64.0 401.0ZM321.1 206.0 L348.9 182.0 L376.7 161.0 L402.1 140.0 L429.9 122.0 L460.0 107.0 L490.1 98.0 L520.3 92.0 L499.4 107.0 L490.1 110.0 L504.0 125.0 L517.9 128.0 L501.7 143.0 L508.7 155.0 L548.0 152.0 L557.3 140.0 L575.8 152.0 L582.8 164.0 L575.8 182.0 L578.2 200.0 L561.9 215.0 L534.2 254.0 L522.6 272.0 L497.1 287.0 L483.2 299.0 L467.0 272.0 L448.5 272.0 L423.0 269.0 L409.1 227.0 L388.2 209.0 L367.4 218.0 L362.8 239.0 L348.9 233.0 L344.2 221.0 L325.7 218.0ZM654.6 83.0 L663.8 65.0 L687.0 62.0 L717.1 65.0 L724.1 53.0 L735.6 68.0 L749.5 68.0 L765.8 83.0 L775.0 119.0 L770.4 134.0 L749.5 119.0 L721.7 110.0 L696.3 101.0 L668.5 101.0 L663.8 95.0ZM98.7 461.0 L108.0 455.0 L115.0 464.0 L126.5 473.0 L140.4 479.0 L142.7 485.0 L128.9 485.0 L121.9 473.0 L108.0 470.0 L105.7 482.0 L98.7 476.0Z" stroke="var(--linia)" stroke-width="17.4"/><path d="M59.4 389.0 L71.0 374.0 L89.5 356.0 L112.6 347.0 L131.2 344.0 L152.0 365.0 L145.1 380.0 L135.8 392.0 L112.6 407.0 L103.4 419.0 L94.1 428.0 L80.2 413.0 L59.4 410.0 L64.0 401.0ZM321.1 206.0 L348.9 182.0 L376.7 161.0 L402.1 140.0 L429.9 122.0 L460.0 107.0 L490.1 98.0 L520.3 92.0 L499.4 107.0 L490.1 110.0 L504.0 125.0 L517.9 128.0 L501.7 143.0 L508.7 155.0 L548.0 152.0 L557.3 140.0 L575.8 152.0 L582.8 164.0 L575.8 182.0 L578.2 200.0 L561.9 215.0 L534.2 254.0 L522.6 272.0 L497.1 287.0 L483.2 299.0 L467.0 272.0 L448.5 272.0 L423.0 269.0 L409.1 227.0 L388.2 209.0 L367.4 218.0 L362.8 239.0 L348.9 233.0 L344.2 221.0 L325.7 218.0ZM654.6 83.0 L663.8 65.0 L687.0 62.0 L717.1 65.0 L724.1 53.0 L735.6 68.0 L749.5 68.0 L765.8 83.0 L775.0 119.0 L770.4 134.0 L749.5 119.0 L721.7 110.0 L696.3 101.0 L668.5 101.0 L663.8 95.0ZM98.7 461.0 L108.0 455.0 L115.0 464.0 L126.5 473.0 L140.4 479.0 L142.7 485.0 L128.9 485.0 L121.9 473.0 L108.0 470.0 L105.7 482.0 L98.7 476.0Z" stroke="var(--mar)" stroke-width="16"/>
+<path class="terra" d="M98.7 461.0 L108.0 455.0 L115.0 464.0 L126.5 473.0 L140.4 479.0 L142.7 485.0 L128.9 485.0 L121.9 473.0 L108.0 470.0 L105.7 482.0 L98.7 476.0Z"/>
+<a href="#eines" aria-label="Eivissa"><path class="terra t-eines" d="M59.4 389.0 L71.0 374.0 L89.5 356.0 L112.6 347.0 L131.2 344.0 L152.0 365.0 L145.1 380.0 L135.8 392.0 L112.6 407.0 L103.4 419.0 L94.1 428.0 L80.2 413.0 L59.4 410.0 L64.0 401.0Z"/></a><a href="#pelicules" aria-label="Mallorca"><path class="terra t-pelicules" d="M321.1 206.0 L348.9 182.0 L376.7 161.0 L402.1 140.0 L429.9 122.0 L460.0 107.0 L490.1 98.0 L520.3 92.0 L499.4 107.0 L490.1 110.0 L504.0 125.0 L517.9 128.0 L501.7 143.0 L508.7 155.0 L548.0 152.0 L557.3 140.0 L575.8 152.0 L582.8 164.0 L575.8 182.0 L578.2 200.0 L561.9 215.0 L534.2 254.0 L522.6 272.0 L497.1 287.0 L483.2 299.0 L467.0 272.0 L448.5 272.0 L423.0 269.0 L409.1 227.0 L388.2 209.0 L367.4 218.0 L362.8 239.0 L348.9 233.0 L344.2 221.0 L325.7 218.0Z"/></a><a href="#musica" aria-label="Menorca"><path class="terra t-musica" d="M654.6 83.0 L663.8 65.0 L687.0 62.0 L717.1 65.0 L724.1 53.0 L735.6 68.0 L749.5 68.0 L765.8 83.0 L775.0 119.0 L770.4 134.0 L749.5 119.0 L721.7 110.0 L696.3 101.0 L668.5 101.0 L663.8 95.0Z"/></a>
+<g class="noms"><text x="106" y="308">Eivissa</text><text x="553" y="311">Mallorca</text><text x="685" y="164">Menorca</text><text x="152" y="494">Formentera</text></g>
 </svg>
-
-<header>
-  <h1>
-    <svg aria-hidden="true" viewBox="0 0 88 48">
+</figure>
+<aside>
+<h1><svg class="logo" aria-hidden="true" viewBox="0 0 88 48">
       <defs>
         <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
           <stop offset="0" stop-color="#aa5cc3"/>
@@ -101,59 +61,9 @@ li { width: 100%; max-width: 360px; padding: 0 .4% 20px; flex: 0 0 auto; }
       <rect width="88" height="48" fill="url(#grad)"/>
       <path d="M12 35V13h7.5a5.5 5.5 0 0 1 0 11H12h8a5.5 5.5 0 0 1 0 11zM50 16c-2-2-4-3-7-3-4 0-7 2-7 5.5 0 8 14 4 14 11 0 3.5-3 5.5-7 5.5-3 0-5.5-1-7.5-3M76 17a10 11 0 1 0 0 14" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>
-    Balears Supercomputing Center
-  </h1>
-  <nav aria-label="Seccions">
-    <a href="#pelicules"><svg aria-hidden="true"><use href="#i-cine"/></svg>Pel·lícules</a>
-    <a href="#musica"><svg aria-hidden="true"><use href="#i-musica"/></svg>Música</a>
-  </nav>
-</header>
-
-<main>
-  <p class="subtitol">Emetent en directe des de Vallcarca</p>
-
-  <section id="pelicules">
-    <h2>Pel·lícules</h2>
-    <ul>
-      <li>
-        <a class="targeta" href="http://100.74.200.27:8097" target="_blank" rel="noopener">
-          <span class="imatge" style="--fons: linear-gradient(135deg, #5b2a6e, #0b5f86)">
-            <svg aria-hidden="true"><use href="#i-cine"/></svg>
-            <strong>Jellyfin</strong>
-          </span>
-          <span class="titol">Reproductor de pel·lícules</span>
-          <span class="access"><svg aria-hidden="true"><use href="#i-casa"/></svg>Accés només des de casa</span>
-        </a>
-      </li>
-      <li>
-        <a class="targeta" href="http://100.74.200.27:7878" target="_blank" rel="noopener">
-          <span class="imatge" style="--fons: linear-gradient(135deg, #6b4a12, #2b2620)">
-            <svg aria-hidden="true"><use href="#i-baixada"/></svg>
-            <strong>Radarr</strong>
-          </span>
-          <span class="titol">Descarregador de pel·lícules</span>
-          <span class="access"><svg aria-hidden="true"><use href="#i-casa"/></svg>Accés només des de casa</span>
-        </a>
-      </li>
-    </ul>
-  </section>
-
-  <section id="musica">
-    <h2>Música</h2>
-    <ul>
-      <li>
-        <a class="targeta" href="http://100.74.200.27:4533" target="_blank" rel="noopener">
-          <span class="imatge" style="--fons: linear-gradient(135deg, #12406b, #0d6b6b)">
-            <svg aria-hidden="true"><use href="#i-musica"/></svg>
-            <strong>Navidrome</strong>
-          </span>
-          <span class="titol">Reproductor de música</span>
-          <span class="access"><svg aria-hidden="true"><use href="#i-mon"/></svg>Accés des de qualsevol lloc</span>
-        </a>
-      </li>
-    </ul>
-  </section>
-</main>
-
+Balears Supercomputing Center</h1>
+<p>Serveis per evitar a la Big Tech, emetent en directe des de Vallcarca</p>
+<section id="eines"><h2>Eines<em>Eivissa</em></h2><a href="http://100.74.200.27:8080" target="_blank" rel="noopener"><i class="ico" style="background:linear-gradient(135deg,#1f5c3a,#1c2b3a)"><svg aria-hidden="true"><use href="#i-cerca"/></svg></i><div><strong>SearXNG</strong><span>Cercador privat</span></div></a></section><section id="pelicules"><h2>Pel·lícules<em>Mallorca</em></h2><a href="http://100.74.200.27:8097" target="_blank" rel="noopener"><i class="ico" style="background:linear-gradient(135deg,#5b2a6e,#0b5f86)"><svg aria-hidden="true"><use href="#i-cine"/></svg></i><div><strong>Jellyfin</strong><span>Reproductor de pel·lícules</span></div></a><a href="http://100.74.200.27:5055/" target="_blank" rel="noopener"><i class="ico" style="background:linear-gradient(135deg,#6b4a12,#2b2620)"><svg aria-hidden="true"><use href="#i-baixada"/></svg></i><div><strong>Jellyseerr</strong><span>Descarregador de pel·lícules</span></div></a></section><section id="musica"><h2>Música<em>Menorca</em></h2><a href="http://100.74.200.27:4533" target="_blank" rel="noopener"><i class="ico" style="background:linear-gradient(135deg,#12406b,#0d6b6b)"><svg aria-hidden="true"><use href="#i-musica"/></svg></i><div><strong>Navidrome</strong><span>Reproductor de música</span></div></a></section>
+</aside>
 </body>
 </html>
